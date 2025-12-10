@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(pip install:*)",
+      "Bash(set DJANGO_SETTINGS_MODULE=config.settings_dev:*)",
+      "Bash(python manage.py migrate:*)",
+      "Bash(echo:*)",
+      "Bash(powershell -Command:*)",
+      "Bash(python:*)",
+      "Bash(npm install)",
+      "Bash(npm start)",
+      "Bash(test:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(timeout /t 5 /nobreak)",
+      "Bash(curl:*)",
+      "Bash(git --version:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

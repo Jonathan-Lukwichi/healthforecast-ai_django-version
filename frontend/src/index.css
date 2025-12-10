@@ -1,0 +1,153 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1E293B;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+/* Glassmorphism card */
+.glass-card {
+  @apply bg-slate-800/50 backdrop-blur-xl border border-slate-700/50 rounded-xl;
+}
+
+/* Gradient text */
+.gradient-text {
+  @apply bg-gradient-to-r from-blue-400 via-cyan-400 to-blue-500 bg-clip-text text-transparent;
+}
+
+/* Animated gradient background */
+.gradient-bg {
+  background: linear-gradient(-45deg, #0B1120, #1E3A8A, #0891B2, #0B1120);
+  background-size: 400% 400%;
+  animation: gradient 15s ease infinite;
+}
+
+/* Gradient orbs */
+.gradient-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  opacity: 0.3;
+}
+
+.gradient-orb-1 {
+  width: 400px;
+  height: 400px;
+  background: linear-gradient(135deg, #3b82f6, #06b6d4);
+  top: -100px;
+  right: -100px;
+}
+
+.gradient-orb-2 {
+  width: 300px;
+  height: 300px;
+  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  bottom: -50px;
+  left: -50px;
+}
+
+/* Button styles */
+.btn-primary {
+  @apply bg-gradient-to-r from-blue-500 to-cyan-500 hover:from-blue-600 hover:to-cyan-600
+         text-white font-medium py-2 px-4 rounded-lg transition-all duration-200
+         shadow-lg shadow-blue-500/25 hover:shadow-blue-500/40;
+}
+
+.btn-secondary {
+  @apply bg-slate-700 hover:bg-slate-600 text-white font-medium py-2 px-4 rounded-lg
+         transition-all duration-200 border border-slate-600;
+}
+
+/* Input styles */
+.input-field {
+  @apply w-full bg-slate-800/50 border border-slate-600 rounded-lg px-4 py-2 text-white
+         placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500
+         focus:border-transparent transition-all duration-200;
+}
+
+/* Table styles */
+.data-table {
+  @apply w-full text-sm text-left text-slate-300;
+}
+
+.data-table thead {
+  @apply text-xs uppercase bg-slate-700/50 text-slate-400;
+}
+
+.data-table th {
+  @apply px-4 py-3;
+}
+
+.data-table td {
+  @apply px-4 py-3 border-b border-slate-700/50;
+}
+
+.data-table tbody tr:hover {
+  @apply bg-slate-700/30;
+}
+
+/* Status badges */
+.badge {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+
+.badge-success {
+  @apply bg-green-500/20 text-green-400 border border-green-500/30;
+}
+
+.badge-warning {
+  @apply bg-amber-500/20 text-amber-400 border border-amber-500/30;
+}
+
+.badge-error {
+  @apply bg-red-500/20 text-red-400 border border-red-500/30;
+}
+
+.badge-info {
+  @apply bg-blue-500/20 text-blue-400 border border-blue-500/30;
+}
+
+/* Trend indicators */
+.trend-up {
+  @apply text-green-400;
+}
+
+.trend-down {
+  @apply text-red-400;
+}
+
+.trend-stable {
+  @apply text-slate-400;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Loading spinner */
+.spinner {
+  @apply animate-spin rounded-full border-2 border-slate-600 border-t-blue-500;
+}
